@@ -58,14 +58,6 @@ php artisan serve --host=0.0.0.0 --port=8000
 ```
 ⚠️ Jangan tutup terminal ini! Backend harus tetap berjalan.
 
-Qwen3-Max
-12:24 AM
-Tentu, Rza! Berikut adalah README.md yang lengkap, jelas, dan indah untuk proyek UAS-mu. File ini akan membantu teman-temanmu menjalankan aplikasi Flutter + Laravel dengan lancar.
-
-✅ Simpan sebagai: README.md di root folder proyek (satu level dengan flutter_tugas_uas_aradabiya/ dan backend_ranu/)
-markdown
-12345678910111213
-
 ## 📂 Struktur Proyek
 
 Flutter Mobile/
